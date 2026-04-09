@@ -1,0 +1,6 @@
+# Project dependencies
+
+selenium        # Browser automation
+pytest          # Test framework
+pytest-html     # Generate HTML test reports
+openpyxl        # Read/write Excel files
